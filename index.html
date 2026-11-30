@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#06140f">
 <title>Muslim Gemeinde e.V. Vilsbiburg – Merkez Camii</title>
-<meta name="description" content="Muslim Gemeinde e.V. Vilsbiburg (Merkez Camii Vilsbiburg) – Moscheeverein seit 1982. Gebetszeiten, Angebote und Kontakt.">
+<meta name="description" content="Muslim Gemeinde e.V. Vilsbiburg (Merkez Camii Vilsbiburg) – Moscheeverein seit 1982. Über uns, Angebote, App und Kontakt.">
 <link rel="icon" type="image/png" href="assets/cami-icon.png">
 <link rel="apple-touch-icon" href="assets/cami-icon.png">
 <link rel="stylesheet" href="assets/site.css">
@@ -13,7 +13,7 @@
   body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
   /* HERO */
   .hero{position:relative;min-height:84svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
-    padding:calc(56px + env(safe-area-inset-top)) 22px 130px;overflow:hidden;isolation:isolate;text-align:center}
+    padding:calc(56px + env(safe-area-inset-top)) 22px 70px;overflow:hidden;isolation:isolate;text-align:center}
   .hero::before{content:"";position:absolute;inset:-160px;z-index:-2;opacity:.16;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23e3bf72' stroke-width='1'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M0 0L24 24M96 0L72 24M0 96L24 72M96 96L72 72'/%3E%3C/g%3E%3C/svg%3E");
     background-size:96px 96px;animation:drift 90s linear infinite;
@@ -36,27 +36,6 @@
   .hero .tagline{color:var(--muted);font-size:.92rem;margin-top:6px;opacity:0;animation:fadeUp 1s 3.3s ease forwards}
   .divider{width:120px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;animation:fadeUp 1s 3.4s ease forwards}
 
-  /* Gebetszeiten */
-  .prayer{position:relative;margin-top:-120px;z-index:2}
-  .next{padding:22px 22px 18px;text-align:center}
-  .chip{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-  .chip i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(227,191,114,.7)}70%{box-shadow:0 0 0 10px rgba(227,191,114,0)}100%{box-shadow:0 0 0 0 rgba(227,191,114,0)}}
-  .next .name{font-family:"Marcellus",serif;font-size:1.55rem;margin-top:6px}
-  .clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:clamp(2.6rem,13vw,3.4rem);letter-spacing:.02em;line-height:1.1;margin:4px 0 2px;
-    background:linear-gradient(180deg,#fff 20%,var(--gold) 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .bar{height:4px;border-radius:4px;background:rgba(255,255,255,.08);margin:14px 4px 4px;overflow:hidden}
-  .bar span{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:width 1s linear}
-  .dates{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--muted);padding:2px 4px 0}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-radius:0 0 24px 24px;overflow:hidden}
-  .cell{background:rgba(6,20,15,.55);padding:14px 6px 13px;text-align:center;transition:background .4s}
-  .cell .n{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.02em}
-  .cell .t{font-variant-numeric:tabular-nums;font-size:1.22rem;font-weight:700;margin-top:2px}
-  .cell svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.6;opacity:.75;margin-bottom:3px}
-  .cell.past{opacity:.42}
-  .cell.now{background:linear-gradient(180deg,rgba(227,191,114,.22),rgba(227,191,114,.06))}
-  .cell.now .n{color:var(--gold)}
-  .note{font-size:.74rem;color:var(--muted);text-align:center;margin-top:12px;opacity:.8}
 
   /* Über uns */
   .about{padding:26px 22px;text-align:center}
@@ -92,7 +71,7 @@
 
   /* Untere Leiste */
   .tabbar{position:fixed;left:0;right:0;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;
-    display:flex;gap:4px;padding:6px;border-radius:22px;width:min(94vw,440px);opacity:0;animation:fadeUp .9s 3.6s ease forwards}
+    display:flex;gap:4px;padding:6px;border-radius:22px;width:min(94vw,340px);opacity:0;animation:fadeUp .9s 3.6s ease forwards}
   .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:16px;color:var(--muted);text-decoration:none;font-size:.7rem;font-weight:600;transition:color .3s,background .3s}
   .tabbar svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7}
   .tabbar a.on{color:var(--bg);background:linear-gradient(180deg,var(--gold),var(--gold2))}
@@ -124,20 +103,6 @@
 </header>
 
 <main class="wrap">
-
-  <section class="prayer" id="gebetszeiten">
-    <div class="glass">
-      <div class="next">
-        <div class="chip"><i></i><span class="de">Nächstes Gebet</span><span class="tr">Sıradaki vakit</span></div>
-        <div class="name" id="nextName">–</div>
-        <div class="clock" id="clock">--:--:--</div>
-        <div class="bar"><span id="bar"></span></div>
-        <div class="dates"><span id="miladi"></span><span id="hicri"></span></div>
-      </div>
-      <div class="grid" id="grid"></div>
-    </div>
-    <p class="note"><span class="de">Automatisch für Vilsbiburg berechnet · kann 1–2 Min. vom Diyanet-Kalender abweichen</span><span class="tr">Vilsbiburg için otomatik hesaplanır · Diyanet takviminden 1–2 dk farklı olabilir</span></p>
-  </section>
 
   <section class="block reveal" id="ueber-uns">
     <div class="head"><h2><span class="de">Über uns</span><span class="tr">Hakkımızda</span></h2><span class="k">Merkez Camii</span></div>
@@ -218,8 +183,7 @@
 </main>
 
 <nav class="tabbar glass" aria-label="Menü">
-  <a href="#gebetszeiten" data-t="gebetszeiten" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg><span class="de">Gebete</span><span class="tr">Vakitler</span></a>
-  <a href="#ueber-uns" data-t="ueber-uns"><svg viewBox="0 0 24 24"><path d="M4 21V11a8 8 0 0 1 16 0v10M2 21h20M12 3V1M9 21v-5a3 3 0 0 1 6 0v5"/></svg><span class="de">Über uns</span><span class="tr">Hakkımızda</span></a>
+  <a href="#ueber-uns" data-t="ueber-uns" class="on"><svg viewBox="0 0 24 24"><path d="M4 21V11a8 8 0 0 1 16 0v10M2 21h20M12 3V1M9 21v-5a3 3 0 0 1 6 0v5"/></svg><span class="de">Über uns</span><span class="tr">Hakkımızda</span></a>
   <a href="#app" data-t="app"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>App</a>
   <a href="#kontakt" data-t="kontakt"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="de">Kontakt</span><span class="tr">İletişim</span></a>
 </nav>
@@ -229,82 +193,13 @@
   document.querySelectorAll(".langsw button").forEach(function(b){b.addEventListener("click",function(){
     var l=b.getAttribute("data-l");document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}
   })});
-  var LAT=48.4497, LNG=12.3556, TZ="Europe/Berlin", FAJR=18, ISHA=17;
-  var TEMKIN={imsak:0,gunes:-7,ogle:5,ikindi:4,aksam:7,yatsi:0};
-  var NAMES=[["imsak","İmsak","Fadschr"],["gunes","Güneş","Sonnenaufgang"],["ogle","Öğle","Mittag"],["ikindi","İkindi","Nachmittag"],["aksam","Akşam","Abend"],["yatsi","Yatsı","Nacht"]];
-  function L(){return document.documentElement.lang==="tr"?"tr":"de"}
-  function NM(n){return L()==="tr"?n[1]:n[2]}
-  var ICONS={
-    imsak:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
-    gunes:'<path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 6v3M5 11l2 1.5M19 11l-2 1.5"/>',
-    ogle:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>',
-    ikindi:'<circle cx="12" cy="13" r="4"/><path d="M12 4v2M4 13h2M18 13h2M6.3 7.3l1.4 1.4M16.3 8.7l1.4-1.4M3 20h18"/>',
-    aksam:'<path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 9V5M9.5 7.5L12 5l2.5 2.5"/>',
-    yatsi:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><path d="M17 4l.5 1.5L19 6l-1.5.5L17 8l-.5-1.5L15 6l1.5-.5z"/>'
-  };
-  var D2R=Math.PI/180,R2D=180/Math.PI;
-  function sin(d){return Math.sin(d*D2R)}function cos(d){return Math.cos(d*D2R)}function tan(d){return Math.tan(d*D2R)}
-  function asin(x){return Math.asin(x)*R2D}function acos(x){return Math.acos(x)*R2D}
-  function atan2(y,x){return Math.atan2(y,x)*R2D}function acot(x){return Math.atan(1/x)*R2D}
-  function fix(a,b){a=a-b*Math.floor(a/b);return a<0?a+b:a}
-  function sunPos(jd){var D=jd-2451545,g=fix(357.529+.98560028*D,360),q=fix(280.459+.98564736*D,360),
-    L=fix(q+1.915*sin(g)+.02*sin(2*g),360),e=23.439-.00000036*D,RA=fix(atan2(cos(e)*sin(L),cos(L))/15,24);
-    return{decl:asin(sin(e)*sin(L)),eqt:q/15-RA}}
-  function julian(y,m,d){if(m<=2){y-=1;m+=12}var A=Math.floor(y/100),B=2-A+Math.floor(A/4);
-    return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5}
-  function compute(y,m,d){
-    var jd=julian(y,m,d)-LNG/(15*24);
-    function noon(t){return fix(12-sunPos(jd+t/24).eqt,24)}
-    function at(a,t,ccw){var s=sunPos(jd+t/24),v=(-sin(a)-sin(s.decl)*sin(LAT))/(cos(s.decl)*cos(LAT)),h=acos(v)/15,n=noon(t);return n+(ccw?-h:h)}
-    function asr(t){var s=sunPos(jd+t/24);return at(-acot(1+tan(Math.abs(LAT-s.decl))),t,false)}
-    var t={imsak:5,gunes:6,ogle:12,ikindi:13,aksam:18,yatsi:18};
-    for(var i=0;i<2;i++)t={imsak:at(FAJR,t.imsak,true),gunes:at(.833,t.gunes,true),ogle:noon(t.ogle),ikindi:asr(t.ikindi),aksam:at(.833,t.aksam,false),yatsi:at(ISHA,t.yatsi,false)};
-    for(var k in t)t[k]-=LNG/15;
-    var night=24-(t.aksam-t.gunes),fp=FAJR/60*night,ip=ISHA/60*night;
-    if(isNaN(t.imsak)||t.gunes-t.imsak>fp)t.imsak=t.gunes-fp;
-    if(isNaN(t.yatsi)||t.yatsi-t.aksam>ip)t.yatsi=t.aksam+ip;
-    var o={};for(var k2 in t)o[k2]=new Date(Date.UTC(y,m-1,d)+Math.round(t[k2]*60+TEMKIN[k2])*60000);return o}
-  function ymdOf(date){var p=new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(date),o={};
-    p.forEach(function(x){o[x.type]=x.value});return[+o.year,+o.month,+o.day]}
-  function shift(ymd,n){var d=new Date(Date.UTC(ymd[0],ymd[1]-1,ymd[2]+n));return[d.getUTCFullYear(),d.getUTCMonth()+1,d.getUTCDate()]}
-  var fmt=new Intl.DateTimeFormat("tr-TR",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hour12:false});
-  function pad(n){return(n<10?"0":"")+n}
-
-  var cacheKey="",today,prevEnd,tomorrowImsak;
-  function render(){
-    var now=new Date(),ymd=ymdOf(now),key=ymd.join("-")+L();
-    if(key!==cacheKey){
-      cacheKey=key;today=compute(ymd[0],ymd[1],ymd[2]);
-      var y=shift(ymd,-1),tm=shift(ymd,1);
-      prevEnd=compute(y[0],y[1],y[2]).yatsi;tomorrowImsak=compute(tm[0],tm[1],tm[2]).imsak;
-      document.getElementById("miladi").textContent=new Intl.DateTimeFormat(L()==="tr"?"tr-TR":"de-DE",{timeZone:TZ,weekday:"long",day:"numeric",month:"long"}).format(now);
-      try{document.getElementById("hicri").textContent=new Intl.DateTimeFormat((L()==="tr"?"tr-TR":"de-DE")+"-u-ca-islamic-umalqura",{timeZone:TZ,day:"numeric",month:"long",year:"numeric"}).format(now).replace(/\s*(AH|MS|Hicri|d\. H\.|n\. d\. H\.)\s*$/,"")}catch(e){}
-    }
-    var nextIdx=-1;for(var i=0;i<NAMES.length;i++){if(today[NAMES[i][0]]>now){nextIdx=i;break}}
-    var curIdx=nextIdx===-1?5:nextIdx-1;
-    var nextT,startT,label;
-    if(nextIdx===-1){nextT=tomorrowImsak;startT=today.yatsi;label=L()==="tr"?"İmsak · yarın":"Fadschr · morgen"}
-    else{nextT=today[NAMES[nextIdx][0]];startT=curIdx>=0?today[NAMES[curIdx][0]]:prevEnd;label=NM(NAMES[nextIdx])}
-    document.getElementById("nextName").textContent=label+" · "+fmt.format(nextT);
-    var s=Math.max(0,Math.floor((nextT-now)/1000));
-    document.getElementById("clock").innerHTML=pad(Math.floor(s/3600))+":"+pad(Math.floor(s%3600/60))+":"+pad(s%60);
-    var pct=Math.min(100,Math.max(0,(now-startT)/(nextT-startT)*100));
-    document.getElementById("bar").style.width=pct.toFixed(2)+"%";
-    var html="";
-    NAMES.forEach(function(n,i){
-      var c="cell";if(i<curIdx||(i===curIdx&&n[0]==="gunes"))c+=" past";if(i===curIdx&&n[0]!=="gunes")c+=" now";
-      html+='<div class="'+c+'"><svg viewBox="0 0 24 24">'+ICONS[n[0]]+'</svg><div class="n">'+NM(n)+'</div><div class="t">'+fmt.format(today[n[0]])+'</div></div>';
-    });
-    var g=document.getElementById("grid");if(g.innerHTML!==html)g.innerHTML=html;
-  }
-  render();setInterval(render,1000);
   document.getElementById("yr").textContent=new Date().getFullYear();
   var els=document.querySelectorAll(".reveal");
   if("IntersectionObserver" in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
     els.forEach(function(el){io.observe(el)});
   } else els.forEach(function(el){el.classList.add("in")});
-  var tabs=document.querySelectorAll(".tabbar a"),ids=["gebetszeiten","ueber-uns","app","kontakt"];
+  var tabs=document.querySelectorAll(".tabbar a"),ids=["ueber-uns","app","kontakt"];
   function onScroll(){var cur=ids[0],mid=window.innerHeight*0.45;
     ids.forEach(function(id){var r=document.getElementById(id).getBoundingClientRect();if(r.top<mid)cur=id});
     if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=ids[ids.length-1];
