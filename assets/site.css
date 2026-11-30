@@ -44,7 +44,7 @@ footer nav a{color:var(--text);text-decoration:none;border-bottom:1px solid var(
 /* Unterseiten (Impressum, Datenschutz) */
 .sub-top{padding:calc(26px + env(safe-area-inset-top)) 0 10px;text-align:center}
 .sub-top a.home{display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:var(--text)}
-.sub-top img{width:150px;height:auto}
+.sub-top img{width:96px;height:auto}
 .sub-top .nm{font-family:"Marcellus",serif;letter-spacing:.05em;font-size:.95rem}
 .doc{padding:26px 22px;margin-top:18px}
 .doc h1{font-family:"Marcellus",serif;font-weight:400;font-size:1.7rem;letter-spacing:.04em;margin-bottom:6px}

@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#06140f">
 <title>Muslim Gemeinde e.V. Vilsbiburg – Merkez Camii</title>
 <meta name="description" content="Muslim Gemeinde e.V. Vilsbiburg (Merkez Camii Vilsbiburg) – Moscheeverein seit 1982. Gebetszeiten, Angebote und Kontakt.">
-<link rel="icon" type="image/png" href="assets/logo-cres.png">
+<link rel="icon" type="image/png" href="assets/cami-icon.png">
+<link rel="apple-touch-icon" href="assets/cami-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 <style>
   body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
@@ -21,15 +22,15 @@
     background:radial-gradient(60% 45% at 50% 38%, rgba(227,191,114,.20), transparent 70%),radial-gradient(90% 70% at 50% 0%, #0f3a2b 0%, transparent 70%),linear-gradient(180deg,#081b14 0%, var(--bg) 100%)}
   @keyframes drift{to{transform:translate(96px,96px)}}
   .bism{font-family:"Amiri",serif;font-size:clamp(1.25rem,5.4vw,1.7rem);color:var(--gold);opacity:0;animation:fadeUp 1.2s .2s ease forwards;margin-bottom:26px;direction:rtl}
-  .logo{position:relative;width:min(88vw,430px);aspect-ratio:2041/1271}
-  .logo img{position:absolute;display:block;user-select:none;-webkit-user-drag:none}
-  .logo .dome{inset:0;width:100%;height:100%;clip-path:inset(100% 0 0 0);animation:rise 1.8s .5s cubic-bezier(.65,0,.25,1) forwards;filter:drop-shadow(0 0 18px rgba(227,191,114,.18))}
-  .logo .cres{left:0;top:0;width:100%;opacity:0;transform:translateY(-14px) scale(.96);animation:cres 1.3s 1.9s cubic-bezier(.2,.8,.2,1) forwards, glow 4s 3.2s ease-in-out infinite}
-  .logo .txt{left:24.01%;top:70.02%;width:52.42%;opacity:0;filter:blur(6px);animation:txt 1.4s 2.5s ease forwards}
+  .logo{position:relative;width:min(62vw,300px);aspect-ratio:1000/966}
+  .logo img{position:absolute;inset:0;display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+  .logo .arch{clip-path:inset(100% 0 0 0);animation:rise 1.3s .5s cubic-bezier(.65,0,.25,1) forwards;filter:drop-shadow(0 0 18px rgba(227,191,114,.18))}
+  .logo .book{opacity:0;transform:translateY(10px);animation:show 1.1s .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .logo .dome{clip-path:inset(100% 0 0 0);animation:rise 1.2s 1.4s cubic-bezier(.65,0,.25,1) forwards}
+  .logo .cres{opacity:0;transform:translateY(-12px) scale(.94);animation:show 1s 2.2s cubic-bezier(.2,.8,.2,1) forwards, glow 4s 3.4s ease-in-out infinite}
   @keyframes rise{to{clip-path:inset(0 0 0 0)}}
-  @keyframes cres{to{opacity:1;transform:none}}
+  @keyframes show{to{opacity:1;transform:none}}
   @keyframes glow{0%,100%{filter:drop-shadow(0 0 6px rgba(227,191,114,.35))}50%{filter:drop-shadow(0 0 22px rgba(227,191,114,.85))}}
-  @keyframes txt{to{opacity:1;filter:blur(0)}}
   @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
   .hero h1{margin-top:30px;font-family:"Marcellus",serif;font-weight:400;font-size:clamp(1.2rem,5vw,1.55rem);letter-spacing:.06em;opacity:0;animation:fadeUp 1s 3.1s ease forwards}
   .hero .tagline{color:var(--muted);font-size:.92rem;margin-top:6px;opacity:0;animation:fadeUp 1s 3.3s ease forwards}
@@ -111,9 +112,10 @@
 <header class="hero" id="top">
   <div class="bism">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</div>
   <div class="logo" role="img" aria-label="Merkez Camii Vilsbiburg 1982">
-    <img class="dome" src="assets/logo-dome.png" alt="">
-    <img class="cres" src="assets/logo-cres.png" alt="">
-    <img class="txt"  src="assets/logo-txt.png" alt="">
+    <img class="arch" src="assets/cami-arch.png" alt="">
+    <img class="book" src="assets/cami-book.png" alt="">
+    <img class="dome" src="assets/cami-dome.png" alt="">
+    <img class="cres" src="assets/cami-cres.png" alt="">
   </div>
   <h1>Muslim Gemeinde e.V. Vilsbiburg</h1>
   <div class="tagline"><span class="de">Merkez Camii · Moscheeverein seit 1982</span><span class="tr">Merkez Camii · 1982'den beri hizmetinizde</span></div>
@@ -178,7 +180,7 @@
   <section class="block reveal" id="app">
     <div class="head"><h2><span class="de">Unsere App</span><span class="tr">Uygulamamız</span></h2></div>
     <div class="app glass">
-      <img src="assets/logo-dome.png" alt="">
+      <img src="assets/cami-logo.png" alt="">
       <div>
         <h3>Merkez Camii Vilsbiburg</h3>
         <p class="de">Gebetszeiten, Ankündigungen der Moschee und Neuigkeiten der Jugend – kostenlos, ohne Werbung, ohne Anmeldung.</p>
